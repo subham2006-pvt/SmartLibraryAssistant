@@ -1,0 +1,1001 @@
+Title,BorrowVolume
+Volume 1 - Handbook of Machine Learning by Robert C. Martin,19
+Volume 2 - Handbook of Data Structures by Jake VanderPlas,26
+Volume 3 - Handbook of Web Development by Stuart Russell,33
+Volume 4 - Handbook of Cybersecurity by Linus Torvalds,40
+Volume 5 - Handbook of Cloud Architecture by Martin Fowler,47
+Volume 6 - Handbook of Database Systems by Andrew Ng,54
+Volume 7 - Handbook of Software Craftsmanship by Donald Knuth,61
+Volume 8 - Handbook of Python Programming by Guido van Rossum,68
+Volume 9 - Handbook of Machine Learning by Robert C. Martin,75
+Volume 10 - Handbook of Data Structures by Jake VanderPlas,82
+Volume 11 - Handbook of Web Development by Stuart Russell,89
+Volume 12 - Handbook of Cybersecurity by Linus Torvalds,96
+Volume 13 - Handbook of Cloud Architecture by Martin Fowler,2
+Volume 14 - Handbook of Database Systems by Andrew Ng,9
+Volume 15 - Handbook of Software Craftsmanship by Donald Knuth,16
+Volume 16 - Handbook of Python Programming by Guido van Rossum,23
+Volume 17 - Handbook of Machine Learning by Robert C. Martin,30
+Volume 18 - Handbook of Data Structures by Jake VanderPlas,37
+Volume 19 - Handbook of Web Development by Stuart Russell,44
+Volume 20 - Handbook of Cybersecurity by Linus Torvalds,51
+Volume 21 - Handbook of Cloud Architecture by Martin Fowler,58
+Volume 22 - Handbook of Database Systems by Andrew Ng,65
+Volume 23 - Handbook of Software Craftsmanship by Donald Knuth,72
+Volume 24 - Handbook of Python Programming by Guido van Rossum,79
+Volume 25 - Handbook of Machine Learning by Robert C. Martin,86
+Volume 26 - Handbook of Data Structures by Jake VanderPlas,93
+Volume 27 - Handbook of Web Development by Stuart Russell,100
+Volume 28 - Handbook of Cybersecurity by Linus Torvalds,6
+Volume 29 - Handbook of Cloud Architecture by Martin Fowler,13
+Volume 30 - Handbook of Database Systems by Andrew Ng,20
+Volume 31 - Handbook of Software Craftsmanship by Donald Knuth,27
+Volume 32 - Handbook of Python Programming by Guido van Rossum,34
+Volume 33 - Handbook of Machine Learning by Robert C. Martin,41
+Volume 34 - Handbook of Data Structures by Jake VanderPlas,48
+Volume 35 - Handbook of Web Development by Stuart Russell,55
+Volume 36 - Handbook of Cybersecurity by Linus Torvalds,62
+Volume 37 - Handbook of Cloud Architecture by Martin Fowler,69
+Volume 38 - Handbook of Database Systems by Andrew Ng,76
+Volume 39 - Handbook of Software Craftsmanship by Donald Knuth,83
+Volume 40 - Handbook of Python Programming by Guido van Rossum,90
+Volume 41 - Handbook of Machine Learning by Robert C. Martin,97
+Volume 42 - Handbook of Data Structures by Jake VanderPlas,3
+Volume 43 - Handbook of Web Development by Stuart Russell,10
+Volume 44 - Handbook of Cybersecurity by Linus Torvalds,17
+Volume 45 - Handbook of Cloud Architecture by Martin Fowler,24
+Volume 46 - Handbook of Database Systems by Andrew Ng,31
+Volume 47 - Handbook of Software Craftsmanship by Donald Knuth,38
+Volume 48 - Handbook of Python Programming by Guido van Rossum,45
+Volume 49 - Handbook of Machine Learning by Robert C. Martin,52
+Volume 50 - Handbook of Data Structures by Jake VanderPlas,59
+Volume 51 - Handbook of Web Development by Stuart Russell,66
+Volume 52 - Handbook of Cybersecurity by Linus Torvalds,73
+Volume 53 - Handbook of Cloud Architecture by Martin Fowler,80
+Volume 54 - Handbook of Database Systems by Andrew Ng,87
+Volume 55 - Handbook of Software Craftsmanship by Donald Knuth,94
+Volume 56 - Handbook of Python Programming by Guido van Rossum,0
+Volume 57 - Handbook of Machine Learning by Robert C. Martin,7
+Volume 58 - Handbook of Data Structures by Jake VanderPlas,14
+Volume 59 - Handbook of Web Development by Stuart Russell,21
+Volume 60 - Handbook of Cybersecurity by Linus Torvalds,28
+Volume 61 - Handbook of Cloud Architecture by Martin Fowler,35
+Volume 62 - Handbook of Database Systems by Andrew Ng,42
+Volume 63 - Handbook of Software Craftsmanship by Donald Knuth,49
+Volume 64 - Handbook of Python Programming by Guido van Rossum,56
+Volume 65 - Handbook of Machine Learning by Robert C. Martin,63
+Volume 66 - Handbook of Data Structures by Jake VanderPlas,70
+Volume 67 - Handbook of Web Development by Stuart Russell,77
+Volume 68 - Handbook of Cybersecurity by Linus Torvalds,84
+Volume 69 - Handbook of Cloud Architecture by Martin Fowler,91
+Volume 70 - Handbook of Database Systems by Andrew Ng,98
+Volume 71 - Handbook of Software Craftsmanship by Donald Knuth,4
+Volume 72 - Handbook of Python Programming by Guido van Rossum,11
+Volume 73 - Handbook of Machine Learning by Robert C. Martin,18
+Volume 74 - Handbook of Data Structures by Jake VanderPlas,25
+Volume 75 - Handbook of Web Development by Stuart Russell,32
+Volume 76 - Handbook of Cybersecurity by Linus Torvalds,39
+Volume 77 - Handbook of Cloud Architecture by Martin Fowler,46
+Volume 78 - Handbook of Database Systems by Andrew Ng,53
+Volume 79 - Handbook of Software Craftsmanship by Donald Knuth,60
+Volume 80 - Handbook of Python Programming by Guido van Rossum,67
+Volume 81 - Handbook of Machine Learning by Robert C. Martin,74
+Volume 82 - Handbook of Data Structures by Jake VanderPlas,81
+Volume 83 - Handbook of Web Development by Stuart Russell,88
+Volume 84 - Handbook of Cybersecurity by Linus Torvalds,95
+Volume 85 - Handbook of Cloud Architecture by Martin Fowler,1
+Volume 86 - Handbook of Database Systems by Andrew Ng,8
+Volume 87 - Handbook of Software Craftsmanship by Donald Knuth,15
+Volume 88 - Handbook of Python Programming by Guido van Rossum,22
+Volume 89 - Handbook of Machine Learning by Robert C. Martin,29
+Volume 90 - Handbook of Data Structures by Jake VanderPlas,36
+Volume 91 - Handbook of Web Development by Stuart Russell,43
+Volume 92 - Handbook of Cybersecurity by Linus Torvalds,50
+Volume 93 - Handbook of Cloud Architecture by Martin Fowler,57
+Volume 94 - Handbook of Database Systems by Andrew Ng,64
+Volume 95 - Handbook of Software Craftsmanship by Donald Knuth,71
+Volume 96 - Handbook of Python Programming by Guido van Rossum,78
+Volume 97 - Handbook of Machine Learning by Robert C. Martin,85
+Volume 98 - Handbook of Data Structures by Jake VanderPlas,92
+Volume 99 - Handbook of Web Development by Stuart Russell,99
+Volume 100 - Handbook of Cybersecurity by Linus Torvalds,5
+Volume 101 - Handbook of Cloud Architecture by Martin Fowler,12
+Volume 102 - Handbook of Database Systems by Andrew Ng,19
+Volume 103 - Handbook of Software Craftsmanship by Donald Knuth,26
+Volume 104 - Handbook of Python Programming by Guido van Rossum,33
+Volume 105 - Handbook of Machine Learning by Robert C. Martin,40
+Volume 106 - Handbook of Data Structures by Jake VanderPlas,47
+Volume 107 - Handbook of Web Development by Stuart Russell,54
+Volume 108 - Handbook of Cybersecurity by Linus Torvalds,61
+Volume 109 - Handbook of Cloud Architecture by Martin Fowler,68
+Volume 110 - Handbook of Database Systems by Andrew Ng,75
+Volume 111 - Handbook of Software Craftsmanship by Donald Knuth,82
+Volume 112 - Handbook of Python Programming by Guido van Rossum,89
+Volume 113 - Handbook of Machine Learning by Robert C. Martin,96
+Volume 114 - Handbook of Data Structures by Jake VanderPlas,2
+Volume 115 - Handbook of Web Development by Stuart Russell,9
+Volume 116 - Handbook of Cybersecurity by Linus Torvalds,16
+Volume 117 - Handbook of Cloud Architecture by Martin Fowler,23
+Volume 118 - Handbook of Database Systems by Andrew Ng,30
+Volume 119 - Handbook of Software Craftsmanship by Donald Knuth,37
+Volume 120 - Handbook of Python Programming by Guido van Rossum,44
+Volume 121 - Handbook of Machine Learning by Robert C. Martin,51
+Volume 122 - Handbook of Data Structures by Jake VanderPlas,58
+Volume 123 - Handbook of Web Development by Stuart Russell,65
+Volume 124 - Handbook of Cybersecurity by Linus Torvalds,72
+Volume 125 - Handbook of Cloud Architecture by Martin Fowler,79
+Volume 126 - Handbook of Database Systems by Andrew Ng,86
+Volume 127 - Handbook of Software Craftsmanship by Donald Knuth,93
+Volume 128 - Handbook of Python Programming by Guido van Rossum,100
+Volume 129 - Handbook of Machine Learning by Robert C. Martin,6
+Volume 130 - Handbook of Data Structures by Jake VanderPlas,13
+Volume 131 - Handbook of Web Development by Stuart Russell,20
+Volume 132 - Handbook of Cybersecurity by Linus Torvalds,27
+Volume 133 - Handbook of Cloud Architecture by Martin Fowler,34
+Volume 134 - Handbook of Database Systems by Andrew Ng,41
+Volume 135 - Handbook of Software Craftsmanship by Donald Knuth,48
+Volume 136 - Handbook of Python Programming by Guido van Rossum,55
+Volume 137 - Handbook of Machine Learning by Robert C. Martin,62
+Volume 138 - Handbook of Data Structures by Jake VanderPlas,69
+Volume 139 - Handbook of Web Development by Stuart Russell,76
+Volume 140 - Handbook of Cybersecurity by Linus Torvalds,83
+Volume 141 - Handbook of Cloud Architecture by Martin Fowler,90
+Volume 142 - Handbook of Database Systems by Andrew Ng,97
+Volume 143 - Handbook of Software Craftsmanship by Donald Knuth,3
+Volume 144 - Handbook of Python Programming by Guido van Rossum,10
+Volume 145 - Handbook of Machine Learning by Robert C. Martin,17
+Volume 146 - Handbook of Data Structures by Jake VanderPlas,24
+Volume 147 - Handbook of Web Development by Stuart Russell,31
+Volume 148 - Handbook of Cybersecurity by Linus Torvalds,38
+Volume 149 - Handbook of Cloud Architecture by Martin Fowler,45
+Volume 150 - Handbook of Database Systems by Andrew Ng,52
+Volume 151 - Handbook of Software Craftsmanship by Donald Knuth,59
+Volume 152 - Handbook of Python Programming by Guido van Rossum,66
+Volume 153 - Handbook of Machine Learning by Robert C. Martin,73
+Volume 154 - Handbook of Data Structures by Jake VanderPlas,80
+Volume 155 - Handbook of Web Development by Stuart Russell,87
+Volume 156 - Handbook of Cybersecurity by Linus Torvalds,94
+Volume 157 - Handbook of Cloud Architecture by Martin Fowler,0
+Volume 158 - Handbook of Database Systems by Andrew Ng,7
+Volume 159 - Handbook of Software Craftsmanship by Donald Knuth,14
+Volume 160 - Handbook of Python Programming by Guido van Rossum,21
+Volume 161 - Handbook of Machine Learning by Robert C. Martin,28
+Volume 162 - Handbook of Data Structures by Jake VanderPlas,35
+Volume 163 - Handbook of Web Development by Stuart Russell,42
+Volume 164 - Handbook of Cybersecurity by Linus Torvalds,49
+Volume 165 - Handbook of Cloud Architecture by Martin Fowler,56
+Volume 166 - Handbook of Database Systems by Andrew Ng,63
+Volume 167 - Handbook of Software Craftsmanship by Donald Knuth,70
+Volume 168 - Handbook of Python Programming by Guido van Rossum,77
+Volume 169 - Handbook of Machine Learning by Robert C. Martin,84
+Volume 170 - Handbook of Data Structures by Jake VanderPlas,91
+Volume 171 - Handbook of Web Development by Stuart Russell,98
+Volume 172 - Handbook of Cybersecurity by Linus Torvalds,4
+Volume 173 - Handbook of Cloud Architecture by Martin Fowler,11
+Volume 174 - Handbook of Database Systems by Andrew Ng,18
+Volume 175 - Handbook of Software Craftsmanship by Donald Knuth,25
+Volume 176 - Handbook of Python Programming by Guido van Rossum,32
+Volume 177 - Handbook of Machine Learning by Robert C. Martin,39
+Volume 178 - Handbook of Data Structures by Jake VanderPlas,46
+Volume 179 - Handbook of Web Development by Stuart Russell,53
+Volume 180 - Handbook of Cybersecurity by Linus Torvalds,60
+Volume 181 - Handbook of Cloud Architecture by Martin Fowler,67
+Volume 182 - Handbook of Database Systems by Andrew Ng,74
+Volume 183 - Handbook of Software Craftsmanship by Donald Knuth,81
+Volume 184 - Handbook of Python Programming by Guido van Rossum,88
+Volume 185 - Handbook of Machine Learning by Robert C. Martin,95
+Volume 186 - Handbook of Data Structures by Jake VanderPlas,1
+Volume 187 - Handbook of Web Development by Stuart Russell,8
+Volume 188 - Handbook of Cybersecurity by Linus Torvalds,15
+Volume 189 - Handbook of Cloud Architecture by Martin Fowler,22
+Volume 190 - Handbook of Database Systems by Andrew Ng,29
+Volume 191 - Handbook of Software Craftsmanship by Donald Knuth,36
+Volume 192 - Handbook of Python Programming by Guido van Rossum,43
+Volume 193 - Handbook of Machine Learning by Robert C. Martin,50
+Volume 194 - Handbook of Data Structures by Jake VanderPlas,57
+Volume 195 - Handbook of Web Development by Stuart Russell,64
+Volume 196 - Handbook of Cybersecurity by Linus Torvalds,71
+Volume 197 - Handbook of Cloud Architecture by Martin Fowler,78
+Volume 198 - Handbook of Database Systems by Andrew Ng,85
+Volume 199 - Handbook of Software Craftsmanship by Donald Knuth,92
+Volume 200 - Handbook of Python Programming by Guido van Rossum,99
+Volume 201 - Handbook of Machine Learning by Robert C. Martin,5
+Volume 202 - Handbook of Data Structures by Jake VanderPlas,12
+Volume 203 - Handbook of Web Development by Stuart Russell,19
+Volume 204 - Handbook of Cybersecurity by Linus Torvalds,26
+Volume 205 - Handbook of Cloud Architecture by Martin Fowler,33
+Volume 206 - Handbook of Database Systems by Andrew Ng,40
+Volume 207 - Handbook of Software Craftsmanship by Donald Knuth,47
+Volume 208 - Handbook of Python Programming by Guido van Rossum,54
+Volume 209 - Handbook of Machine Learning by Robert C. Martin,61
+Volume 210 - Handbook of Data Structures by Jake VanderPlas,68
+Volume 211 - Handbook of Web Development by Stuart Russell,75
+Volume 212 - Handbook of Cybersecurity by Linus Torvalds,82
+Volume 213 - Handbook of Cloud Architecture by Martin Fowler,89
+Volume 214 - Handbook of Database Systems by Andrew Ng,96
+Volume 215 - Handbook of Software Craftsmanship by Donald Knuth,2
+Volume 216 - Handbook of Python Programming by Guido van Rossum,9
+Volume 217 - Handbook of Machine Learning by Robert C. Martin,16
+Volume 218 - Handbook of Data Structures by Jake VanderPlas,23
+Volume 219 - Handbook of Web Development by Stuart Russell,30
+Volume 220 - Handbook of Cybersecurity by Linus Torvalds,37
+Volume 221 - Handbook of Cloud Architecture by Martin Fowler,44
+Volume 222 - Handbook of Database Systems by Andrew Ng,51
+Volume 223 - Handbook of Software Craftsmanship by Donald Knuth,58
+Volume 224 - Handbook of Python Programming by Guido van Rossum,65
+Volume 225 - Handbook of Machine Learning by Robert C. Martin,72
+Volume 226 - Handbook of Data Structures by Jake VanderPlas,79
+Volume 227 - Handbook of Web Development by Stuart Russell,86
+Volume 228 - Handbook of Cybersecurity by Linus Torvalds,93
+Volume 229 - Handbook of Cloud Architecture by Martin Fowler,100
+Volume 230 - Handbook of Database Systems by Andrew Ng,6
+Volume 231 - Handbook of Software Craftsmanship by Donald Knuth,13
+Volume 232 - Handbook of Python Programming by Guido van Rossum,20
+Volume 233 - Handbook of Machine Learning by Robert C. Martin,27
+Volume 234 - Handbook of Data Structures by Jake VanderPlas,34
+Volume 235 - Handbook of Web Development by Stuart Russell,41
+Volume 236 - Handbook of Cybersecurity by Linus Torvalds,48
+Volume 237 - Handbook of Cloud Architecture by Martin Fowler,55
+Volume 238 - Handbook of Database Systems by Andrew Ng,62
+Volume 239 - Handbook of Software Craftsmanship by Donald Knuth,69
+Volume 240 - Handbook of Python Programming by Guido van Rossum,76
+Volume 241 - Handbook of Machine Learning by Robert C. Martin,83
+Volume 242 - Handbook of Data Structures by Jake VanderPlas,90
+Volume 243 - Handbook of Web Development by Stuart Russell,97
+Volume 244 - Handbook of Cybersecurity by Linus Torvalds,3
+Volume 245 - Handbook of Cloud Architecture by Martin Fowler,10
+Volume 246 - Handbook of Database Systems by Andrew Ng,17
+Volume 247 - Handbook of Software Craftsmanship by Donald Knuth,24
+Volume 248 - Handbook of Python Programming by Guido van Rossum,31
+Volume 249 - Handbook of Machine Learning by Robert C. Martin,38
+Volume 250 - Handbook of Data Structures by Jake VanderPlas,45
+Volume 251 - Handbook of Web Development by Stuart Russell,52
+Volume 252 - Handbook of Cybersecurity by Linus Torvalds,59
+Volume 253 - Handbook of Cloud Architecture by Martin Fowler,66
+Volume 254 - Handbook of Database Systems by Andrew Ng,73
+Volume 255 - Handbook of Software Craftsmanship by Donald Knuth,80
+Volume 256 - Handbook of Python Programming by Guido van Rossum,87
+Volume 257 - Handbook of Machine Learning by Robert C. Martin,94
+Volume 258 - Handbook of Data Structures by Jake VanderPlas,0
+Volume 259 - Handbook of Web Development by Stuart Russell,7
+Volume 260 - Handbook of Cybersecurity by Linus Torvalds,14
+Volume 261 - Handbook of Cloud Architecture by Martin Fowler,21
+Volume 262 - Handbook of Database Systems by Andrew Ng,28
+Volume 263 - Handbook of Software Craftsmanship by Donald Knuth,35
+Volume 264 - Handbook of Python Programming by Guido van Rossum,42
+Volume 265 - Handbook of Machine Learning by Robert C. Martin,49
+Volume 266 - Handbook of Data Structures by Jake VanderPlas,56
+Volume 267 - Handbook of Web Development by Stuart Russell,63
+Volume 268 - Handbook of Cybersecurity by Linus Torvalds,70
+Volume 269 - Handbook of Cloud Architecture by Martin Fowler,77
+Volume 270 - Handbook of Database Systems by Andrew Ng,84
+Volume 271 - Handbook of Software Craftsmanship by Donald Knuth,91
+Volume 272 - Handbook of Python Programming by Guido van Rossum,98
+Volume 273 - Handbook of Machine Learning by Robert C. Martin,4
+Volume 274 - Handbook of Data Structures by Jake VanderPlas,11
+Volume 275 - Handbook of Web Development by Stuart Russell,18
+Volume 276 - Handbook of Cybersecurity by Linus Torvalds,25
+Volume 277 - Handbook of Cloud Architecture by Martin Fowler,32
+Volume 278 - Handbook of Database Systems by Andrew Ng,39
+Volume 279 - Handbook of Software Craftsmanship by Donald Knuth,46
+Volume 280 - Handbook of Python Programming by Guido van Rossum,53
+Volume 281 - Handbook of Machine Learning by Robert C. Martin,60
+Volume 282 - Handbook of Data Structures by Jake VanderPlas,67
+Volume 283 - Handbook of Web Development by Stuart Russell,74
+Volume 284 - Handbook of Cybersecurity by Linus Torvalds,81
+Volume 285 - Handbook of Cloud Architecture by Martin Fowler,88
+Volume 286 - Handbook of Database Systems by Andrew Ng,95
+Volume 287 - Handbook of Software Craftsmanship by Donald Knuth,1
+Volume 288 - Handbook of Python Programming by Guido van Rossum,8
+Volume 289 - Handbook of Machine Learning by Robert C. Martin,15
+Volume 290 - Handbook of Data Structures by Jake VanderPlas,22
+Volume 291 - Handbook of Web Development by Stuart Russell,29
+Volume 292 - Handbook of Cybersecurity by Linus Torvalds,36
+Volume 293 - Handbook of Cloud Architecture by Martin Fowler,43
+Volume 294 - Handbook of Database Systems by Andrew Ng,50
+Volume 295 - Handbook of Software Craftsmanship by Donald Knuth,57
+Volume 296 - Handbook of Python Programming by Guido van Rossum,64
+Volume 297 - Handbook of Machine Learning by Robert C. Martin,71
+Volume 298 - Handbook of Data Structures by Jake VanderPlas,78
+Volume 299 - Handbook of Web Development by Stuart Russell,85
+Volume 300 - Handbook of Cybersecurity by Linus Torvalds,92
+Volume 301 - Handbook of Cloud Architecture by Martin Fowler,99
+Volume 302 - Handbook of Database Systems by Andrew Ng,5
+Volume 303 - Handbook of Software Craftsmanship by Donald Knuth,12
+Volume 304 - Handbook of Python Programming by Guido van Rossum,19
+Volume 305 - Handbook of Machine Learning by Robert C. Martin,26
+Volume 306 - Handbook of Data Structures by Jake VanderPlas,33
+Volume 307 - Handbook of Web Development by Stuart Russell,40
+Volume 308 - Handbook of Cybersecurity by Linus Torvalds,47
+Volume 309 - Handbook of Cloud Architecture by Martin Fowler,54
+Volume 310 - Handbook of Database Systems by Andrew Ng,61
+Volume 311 - Handbook of Software Craftsmanship by Donald Knuth,68
+Volume 312 - Handbook of Python Programming by Guido van Rossum,75
+Volume 313 - Handbook of Machine Learning by Robert C. Martin,82
+Volume 314 - Handbook of Data Structures by Jake VanderPlas,89
+Volume 315 - Handbook of Web Development by Stuart Russell,96
+Volume 316 - Handbook of Cybersecurity by Linus Torvalds,2
+Volume 317 - Handbook of Cloud Architecture by Martin Fowler,9
+Volume 318 - Handbook of Database Systems by Andrew Ng,16
+Volume 319 - Handbook of Software Craftsmanship by Donald Knuth,23
+Volume 320 - Handbook of Python Programming by Guido van Rossum,30
+Volume 321 - Handbook of Machine Learning by Robert C. Martin,37
+Volume 322 - Handbook of Data Structures by Jake VanderPlas,44
+Volume 323 - Handbook of Web Development by Stuart Russell,51
+Volume 324 - Handbook of Cybersecurity by Linus Torvalds,58
+Volume 325 - Handbook of Cloud Architecture by Martin Fowler,65
+Volume 326 - Handbook of Database Systems by Andrew Ng,72
+Volume 327 - Handbook of Software Craftsmanship by Donald Knuth,79
+Volume 328 - Handbook of Python Programming by Guido van Rossum,86
+Volume 329 - Handbook of Machine Learning by Robert C. Martin,93
+Volume 330 - Handbook of Data Structures by Jake VanderPlas,100
+Volume 331 - Handbook of Web Development by Stuart Russell,6
+Volume 332 - Handbook of Cybersecurity by Linus Torvalds,13
+Volume 333 - Handbook of Cloud Architecture by Martin Fowler,20
+Volume 334 - Handbook of Database Systems by Andrew Ng,27
+Volume 335 - Handbook of Software Craftsmanship by Donald Knuth,34
+Volume 336 - Handbook of Python Programming by Guido van Rossum,41
+Volume 337 - Handbook of Machine Learning by Robert C. Martin,48
+Volume 338 - Handbook of Data Structures by Jake VanderPlas,55
+Volume 339 - Handbook of Web Development by Stuart Russell,62
+Volume 340 - Handbook of Cybersecurity by Linus Torvalds,69
+Volume 341 - Handbook of Cloud Architecture by Martin Fowler,76
+Volume 342 - Handbook of Database Systems by Andrew Ng,83
+Volume 343 - Handbook of Software Craftsmanship by Donald Knuth,90
+Volume 344 - Handbook of Python Programming by Guido van Rossum,97
+Volume 345 - Handbook of Machine Learning by Robert C. Martin,3
+Volume 346 - Handbook of Data Structures by Jake VanderPlas,10
+Volume 347 - Handbook of Web Development by Stuart Russell,17
+Volume 348 - Handbook of Cybersecurity by Linus Torvalds,24
+Volume 349 - Handbook of Cloud Architecture by Martin Fowler,31
+Volume 350 - Handbook of Database Systems by Andrew Ng,38
+Volume 351 - Handbook of Software Craftsmanship by Donald Knuth,45
+Volume 352 - Handbook of Python Programming by Guido van Rossum,52
+Volume 353 - Handbook of Machine Learning by Robert C. Martin,59
+Volume 354 - Handbook of Data Structures by Jake VanderPlas,66
+Volume 355 - Handbook of Web Development by Stuart Russell,73
+Volume 356 - Handbook of Cybersecurity by Linus Torvalds,80
+Volume 357 - Handbook of Cloud Architecture by Martin Fowler,87
+Volume 358 - Handbook of Database Systems by Andrew Ng,94
+Volume 359 - Handbook of Software Craftsmanship by Donald Knuth,0
+Volume 360 - Handbook of Python Programming by Guido van Rossum,7
+Volume 361 - Handbook of Machine Learning by Robert C. Martin,14
+Volume 362 - Handbook of Data Structures by Jake VanderPlas,21
+Volume 363 - Handbook of Web Development by Stuart Russell,28
+Volume 364 - Handbook of Cybersecurity by Linus Torvalds,35
+Volume 365 - Handbook of Cloud Architecture by Martin Fowler,42
+Volume 366 - Handbook of Database Systems by Andrew Ng,49
+Volume 367 - Handbook of Software Craftsmanship by Donald Knuth,56
+Volume 368 - Handbook of Python Programming by Guido van Rossum,63
+Volume 369 - Handbook of Machine Learning by Robert C. Martin,70
+Volume 370 - Handbook of Data Structures by Jake VanderPlas,77
+Volume 371 - Handbook of Web Development by Stuart Russell,84
+Volume 372 - Handbook of Cybersecurity by Linus Torvalds,91
+Volume 373 - Handbook of Cloud Architecture by Martin Fowler,98
+Volume 374 - Handbook of Database Systems by Andrew Ng,4
+Volume 375 - Handbook of Software Craftsmanship by Donald Knuth,11
+Volume 376 - Handbook of Python Programming by Guido van Rossum,18
+Volume 377 - Handbook of Machine Learning by Robert C. Martin,25
+Volume 378 - Handbook of Data Structures by Jake VanderPlas,32
+Volume 379 - Handbook of Web Development by Stuart Russell,39
+Volume 380 - Handbook of Cybersecurity by Linus Torvalds,46
+Volume 381 - Handbook of Cloud Architecture by Martin Fowler,53
+Volume 382 - Handbook of Database Systems by Andrew Ng,60
+Volume 383 - Handbook of Software Craftsmanship by Donald Knuth,67
+Volume 384 - Handbook of Python Programming by Guido van Rossum,74
+Volume 385 - Handbook of Machine Learning by Robert C. Martin,81
+Volume 386 - Handbook of Data Structures by Jake VanderPlas,88
+Volume 387 - Handbook of Web Development by Stuart Russell,95
+Volume 388 - Handbook of Cybersecurity by Linus Torvalds,1
+Volume 389 - Handbook of Cloud Architecture by Martin Fowler,8
+Volume 390 - Handbook of Database Systems by Andrew Ng,15
+Volume 391 - Handbook of Software Craftsmanship by Donald Knuth,22
+Volume 392 - Handbook of Python Programming by Guido van Rossum,29
+Volume 393 - Handbook of Machine Learning by Robert C. Martin,36
+Volume 394 - Handbook of Data Structures by Jake VanderPlas,43
+Volume 395 - Handbook of Web Development by Stuart Russell,50
+Volume 396 - Handbook of Cybersecurity by Linus Torvalds,57
+Volume 397 - Handbook of Cloud Architecture by Martin Fowler,64
+Volume 398 - Handbook of Database Systems by Andrew Ng,71
+Volume 399 - Handbook of Software Craftsmanship by Donald Knuth,78
+Volume 400 - Handbook of Python Programming by Guido van Rossum,85
+Volume 401 - Handbook of Machine Learning by Robert C. Martin,92
+Volume 402 - Handbook of Data Structures by Jake VanderPlas,99
+Volume 403 - Handbook of Web Development by Stuart Russell,5
+Volume 404 - Handbook of Cybersecurity by Linus Torvalds,12
+Volume 405 - Handbook of Cloud Architecture by Martin Fowler,19
+Volume 406 - Handbook of Database Systems by Andrew Ng,26
+Volume 407 - Handbook of Software Craftsmanship by Donald Knuth,33
+Volume 408 - Handbook of Python Programming by Guido van Rossum,40
+Volume 409 - Handbook of Machine Learning by Robert C. Martin,47
+Volume 410 - Handbook of Data Structures by Jake VanderPlas,54
+Volume 411 - Handbook of Web Development by Stuart Russell,61
+Volume 412 - Handbook of Cybersecurity by Linus Torvalds,68
+Volume 413 - Handbook of Cloud Architecture by Martin Fowler,75
+Volume 414 - Handbook of Database Systems by Andrew Ng,82
+Volume 415 - Handbook of Software Craftsmanship by Donald Knuth,89
+Volume 416 - Handbook of Python Programming by Guido van Rossum,96
+Volume 417 - Handbook of Machine Learning by Robert C. Martin,2
+Volume 418 - Handbook of Data Structures by Jake VanderPlas,9
+Volume 419 - Handbook of Web Development by Stuart Russell,16
+Volume 420 - Handbook of Cybersecurity by Linus Torvalds,23
+Volume 421 - Handbook of Cloud Architecture by Martin Fowler,30
+Volume 422 - Handbook of Database Systems by Andrew Ng,37
+Volume 423 - Handbook of Software Craftsmanship by Donald Knuth,44
+Volume 424 - Handbook of Python Programming by Guido van Rossum,51
+Volume 425 - Handbook of Machine Learning by Robert C. Martin,58
+Volume 426 - Handbook of Data Structures by Jake VanderPlas,65
+Volume 427 - Handbook of Web Development by Stuart Russell,72
+Volume 428 - Handbook of Cybersecurity by Linus Torvalds,79
+Volume 429 - Handbook of Cloud Architecture by Martin Fowler,86
+Volume 430 - Handbook of Database Systems by Andrew Ng,93
+Volume 431 - Handbook of Software Craftsmanship by Donald Knuth,100
+Volume 432 - Handbook of Python Programming by Guido van Rossum,6
+Volume 433 - Handbook of Machine Learning by Robert C. Martin,13
+Volume 434 - Handbook of Data Structures by Jake VanderPlas,20
+Volume 435 - Handbook of Web Development by Stuart Russell,27
+Volume 436 - Handbook of Cybersecurity by Linus Torvalds,34
+Volume 437 - Handbook of Cloud Architecture by Martin Fowler,41
+Volume 438 - Handbook of Database Systems by Andrew Ng,48
+Volume 439 - Handbook of Software Craftsmanship by Donald Knuth,55
+Volume 440 - Handbook of Python Programming by Guido van Rossum,62
+Volume 441 - Handbook of Machine Learning by Robert C. Martin,69
+Volume 442 - Handbook of Data Structures by Jake VanderPlas,76
+Volume 443 - Handbook of Web Development by Stuart Russell,83
+Volume 444 - Handbook of Cybersecurity by Linus Torvalds,90
+Volume 445 - Handbook of Cloud Architecture by Martin Fowler,97
+Volume 446 - Handbook of Database Systems by Andrew Ng,3
+Volume 447 - Handbook of Software Craftsmanship by Donald Knuth,10
+Volume 448 - Handbook of Python Programming by Guido van Rossum,17
+Volume 449 - Handbook of Machine Learning by Robert C. Martin,24
+Volume 450 - Handbook of Data Structures by Jake VanderPlas,31
+Volume 451 - Handbook of Web Development by Stuart Russell,38
+Volume 452 - Handbook of Cybersecurity by Linus Torvalds,45
+Volume 453 - Handbook of Cloud Architecture by Martin Fowler,52
+Volume 454 - Handbook of Database Systems by Andrew Ng,59
+Volume 455 - Handbook of Software Craftsmanship by Donald Knuth,66
+Volume 456 - Handbook of Python Programming by Guido van Rossum,73
+Volume 457 - Handbook of Machine Learning by Robert C. Martin,80
+Volume 458 - Handbook of Data Structures by Jake VanderPlas,87
+Volume 459 - Handbook of Web Development by Stuart Russell,94
+Volume 460 - Handbook of Cybersecurity by Linus Torvalds,0
+Volume 461 - Handbook of Cloud Architecture by Martin Fowler,7
+Volume 462 - Handbook of Database Systems by Andrew Ng,14
+Volume 463 - Handbook of Software Craftsmanship by Donald Knuth,21
+Volume 464 - Handbook of Python Programming by Guido van Rossum,28
+Volume 465 - Handbook of Machine Learning by Robert C. Martin,35
+Volume 466 - Handbook of Data Structures by Jake VanderPlas,42
+Volume 467 - Handbook of Web Development by Stuart Russell,49
+Volume 468 - Handbook of Cybersecurity by Linus Torvalds,56
+Volume 469 - Handbook of Cloud Architecture by Martin Fowler,63
+Volume 470 - Handbook of Database Systems by Andrew Ng,70
+Volume 471 - Handbook of Software Craftsmanship by Donald Knuth,77
+Volume 472 - Handbook of Python Programming by Guido van Rossum,84
+Volume 473 - Handbook of Machine Learning by Robert C. Martin,91
+Volume 474 - Handbook of Data Structures by Jake VanderPlas,98
+Volume 475 - Handbook of Web Development by Stuart Russell,4
+Volume 476 - Handbook of Cybersecurity by Linus Torvalds,11
+Volume 477 - Handbook of Cloud Architecture by Martin Fowler,18
+Volume 478 - Handbook of Database Systems by Andrew Ng,25
+Volume 479 - Handbook of Software Craftsmanship by Donald Knuth,32
+Volume 480 - Handbook of Python Programming by Guido van Rossum,39
+Volume 481 - Handbook of Machine Learning by Robert C. Martin,46
+Volume 482 - Handbook of Data Structures by Jake VanderPlas,53
+Volume 483 - Handbook of Web Development by Stuart Russell,60
+Volume 484 - Handbook of Cybersecurity by Linus Torvalds,67
+Volume 485 - Handbook of Cloud Architecture by Martin Fowler,74
+Volume 486 - Handbook of Database Systems by Andrew Ng,81
+Volume 487 - Handbook of Software Craftsmanship by Donald Knuth,88
+Volume 488 - Handbook of Python Programming by Guido van Rossum,95
+Volume 489 - Handbook of Machine Learning by Robert C. Martin,1
+Volume 490 - Handbook of Data Structures by Jake VanderPlas,8
+Volume 491 - Handbook of Web Development by Stuart Russell,15
+Volume 492 - Handbook of Cybersecurity by Linus Torvalds,22
+Volume 493 - Handbook of Cloud Architecture by Martin Fowler,29
+Volume 494 - Handbook of Database Systems by Andrew Ng,36
+Volume 495 - Handbook of Software Craftsmanship by Donald Knuth,43
+Volume 496 - Handbook of Python Programming by Guido van Rossum,50
+Volume 497 - Handbook of Machine Learning by Robert C. Martin,57
+Volume 498 - Handbook of Data Structures by Jake VanderPlas,64
+Volume 499 - Handbook of Web Development by Stuart Russell,71
+Volume 500 - Handbook of Cybersecurity by Linus Torvalds,78
+Volume 501 - Handbook of Cloud Architecture by Martin Fowler,85
+Volume 502 - Handbook of Database Systems by Andrew Ng,92
+Volume 503 - Handbook of Software Craftsmanship by Donald Knuth,99
+Volume 504 - Handbook of Python Programming by Guido van Rossum,5
+Volume 505 - Handbook of Machine Learning by Robert C. Martin,12
+Volume 506 - Handbook of Data Structures by Jake VanderPlas,19
+Volume 507 - Handbook of Web Development by Stuart Russell,26
+Volume 508 - Handbook of Cybersecurity by Linus Torvalds,33
+Volume 509 - Handbook of Cloud Architecture by Martin Fowler,40
+Volume 510 - Handbook of Database Systems by Andrew Ng,47
+Volume 511 - Handbook of Software Craftsmanship by Donald Knuth,54
+Volume 512 - Handbook of Python Programming by Guido van Rossum,61
+Volume 513 - Handbook of Machine Learning by Robert C. Martin,68
+Volume 514 - Handbook of Data Structures by Jake VanderPlas,75
+Volume 515 - Handbook of Web Development by Stuart Russell,82
+Volume 516 - Handbook of Cybersecurity by Linus Torvalds,89
+Volume 517 - Handbook of Cloud Architecture by Martin Fowler,96
+Volume 518 - Handbook of Database Systems by Andrew Ng,2
+Volume 519 - Handbook of Software Craftsmanship by Donald Knuth,9
+Volume 520 - Handbook of Python Programming by Guido van Rossum,16
+Volume 521 - Handbook of Machine Learning by Robert C. Martin,23
+Volume 522 - Handbook of Data Structures by Jake VanderPlas,30
+Volume 523 - Handbook of Web Development by Stuart Russell,37
+Volume 524 - Handbook of Cybersecurity by Linus Torvalds,44
+Volume 525 - Handbook of Cloud Architecture by Martin Fowler,51
+Volume 526 - Handbook of Database Systems by Andrew Ng,58
+Volume 527 - Handbook of Software Craftsmanship by Donald Knuth,65
+Volume 528 - Handbook of Python Programming by Guido van Rossum,72
+Volume 529 - Handbook of Machine Learning by Robert C. Martin,79
+Volume 530 - Handbook of Data Structures by Jake VanderPlas,86
+Volume 531 - Handbook of Web Development by Stuart Russell,93
+Volume 532 - Handbook of Cybersecurity by Linus Torvalds,100
+Volume 533 - Handbook of Cloud Architecture by Martin Fowler,6
+Volume 534 - Handbook of Database Systems by Andrew Ng,13
+Volume 535 - Handbook of Software Craftsmanship by Donald Knuth,20
+Volume 536 - Handbook of Python Programming by Guido van Rossum,27
+Volume 537 - Handbook of Machine Learning by Robert C. Martin,34
+Volume 538 - Handbook of Data Structures by Jake VanderPlas,41
+Volume 539 - Handbook of Web Development by Stuart Russell,48
+Volume 540 - Handbook of Cybersecurity by Linus Torvalds,55
+Volume 541 - Handbook of Cloud Architecture by Martin Fowler,62
+Volume 542 - Handbook of Database Systems by Andrew Ng,69
+Volume 543 - Handbook of Software Craftsmanship by Donald Knuth,76
+Volume 544 - Handbook of Python Programming by Guido van Rossum,83
+Volume 545 - Handbook of Machine Learning by Robert C. Martin,90
+Volume 546 - Handbook of Data Structures by Jake VanderPlas,97
+Volume 547 - Handbook of Web Development by Stuart Russell,3
+Volume 548 - Handbook of Cybersecurity by Linus Torvalds,10
+Volume 549 - Handbook of Cloud Architecture by Martin Fowler,17
+Volume 550 - Handbook of Database Systems by Andrew Ng,24
+Volume 551 - Handbook of Software Craftsmanship by Donald Knuth,31
+Volume 552 - Handbook of Python Programming by Guido van Rossum,38
+Volume 553 - Handbook of Machine Learning by Robert C. Martin,45
+Volume 554 - Handbook of Data Structures by Jake VanderPlas,52
+Volume 555 - Handbook of Web Development by Stuart Russell,59
+Volume 556 - Handbook of Cybersecurity by Linus Torvalds,66
+Volume 557 - Handbook of Cloud Architecture by Martin Fowler,73
+Volume 558 - Handbook of Database Systems by Andrew Ng,80
+Volume 559 - Handbook of Software Craftsmanship by Donald Knuth,87
+Volume 560 - Handbook of Python Programming by Guido van Rossum,94
+Volume 561 - Handbook of Machine Learning by Robert C. Martin,0
+Volume 562 - Handbook of Data Structures by Jake VanderPlas,7
+Volume 563 - Handbook of Web Development by Stuart Russell,14
+Volume 564 - Handbook of Cybersecurity by Linus Torvalds,21
+Volume 565 - Handbook of Cloud Architecture by Martin Fowler,28
+Volume 566 - Handbook of Database Systems by Andrew Ng,35
+Volume 567 - Handbook of Software Craftsmanship by Donald Knuth,42
+Volume 568 - Handbook of Python Programming by Guido van Rossum,49
+Volume 569 - Handbook of Machine Learning by Robert C. Martin,56
+Volume 570 - Handbook of Data Structures by Jake VanderPlas,63
+Volume 571 - Handbook of Web Development by Stuart Russell,70
+Volume 572 - Handbook of Cybersecurity by Linus Torvalds,77
+Volume 573 - Handbook of Cloud Architecture by Martin Fowler,84
+Volume 574 - Handbook of Database Systems by Andrew Ng,91
+Volume 575 - Handbook of Software Craftsmanship by Donald Knuth,98
+Volume 576 - Handbook of Python Programming by Guido van Rossum,4
+Volume 577 - Handbook of Machine Learning by Robert C. Martin,11
+Volume 578 - Handbook of Data Structures by Jake VanderPlas,18
+Volume 579 - Handbook of Web Development by Stuart Russell,25
+Volume 580 - Handbook of Cybersecurity by Linus Torvalds,32
+Volume 581 - Handbook of Cloud Architecture by Martin Fowler,39
+Volume 582 - Handbook of Database Systems by Andrew Ng,46
+Volume 583 - Handbook of Software Craftsmanship by Donald Knuth,53
+Volume 584 - Handbook of Python Programming by Guido van Rossum,60
+Volume 585 - Handbook of Machine Learning by Robert C. Martin,67
+Volume 586 - Handbook of Data Structures by Jake VanderPlas,74
+Volume 587 - Handbook of Web Development by Stuart Russell,81
+Volume 588 - Handbook of Cybersecurity by Linus Torvalds,88
+Volume 589 - Handbook of Cloud Architecture by Martin Fowler,95
+Volume 590 - Handbook of Database Systems by Andrew Ng,1
+Volume 591 - Handbook of Software Craftsmanship by Donald Knuth,8
+Volume 592 - Handbook of Python Programming by Guido van Rossum,15
+Volume 593 - Handbook of Machine Learning by Robert C. Martin,22
+Volume 594 - Handbook of Data Structures by Jake VanderPlas,29
+Volume 595 - Handbook of Web Development by Stuart Russell,36
+Volume 596 - Handbook of Cybersecurity by Linus Torvalds,43
+Volume 597 - Handbook of Cloud Architecture by Martin Fowler,50
+Volume 598 - Handbook of Database Systems by Andrew Ng,57
+Volume 599 - Handbook of Software Craftsmanship by Donald Knuth,64
+Volume 600 - Handbook of Python Programming by Guido van Rossum,71
+Volume 601 - Handbook of Machine Learning by Robert C. Martin,78
+Volume 602 - Handbook of Data Structures by Jake VanderPlas,85
+Volume 603 - Handbook of Web Development by Stuart Russell,92
+Volume 604 - Handbook of Cybersecurity by Linus Torvalds,99
+Volume 605 - Handbook of Cloud Architecture by Martin Fowler,5
+Volume 606 - Handbook of Database Systems by Andrew Ng,12
+Volume 607 - Handbook of Software Craftsmanship by Donald Knuth,19
+Volume 608 - Handbook of Python Programming by Guido van Rossum,26
+Volume 609 - Handbook of Machine Learning by Robert C. Martin,33
+Volume 610 - Handbook of Data Structures by Jake VanderPlas,40
+Volume 611 - Handbook of Web Development by Stuart Russell,47
+Volume 612 - Handbook of Cybersecurity by Linus Torvalds,54
+Volume 613 - Handbook of Cloud Architecture by Martin Fowler,61
+Volume 614 - Handbook of Database Systems by Andrew Ng,68
+Volume 615 - Handbook of Software Craftsmanship by Donald Knuth,75
+Volume 616 - Handbook of Python Programming by Guido van Rossum,82
+Volume 617 - Handbook of Machine Learning by Robert C. Martin,89
+Volume 618 - Handbook of Data Structures by Jake VanderPlas,96
+Volume 619 - Handbook of Web Development by Stuart Russell,2
+Volume 620 - Handbook of Cybersecurity by Linus Torvalds,9
+Volume 621 - Handbook of Cloud Architecture by Martin Fowler,16
+Volume 622 - Handbook of Database Systems by Andrew Ng,23
+Volume 623 - Handbook of Software Craftsmanship by Donald Knuth,30
+Volume 624 - Handbook of Python Programming by Guido van Rossum,37
+Volume 625 - Handbook of Machine Learning by Robert C. Martin,44
+Volume 626 - Handbook of Data Structures by Jake VanderPlas,51
+Volume 627 - Handbook of Web Development by Stuart Russell,58
+Volume 628 - Handbook of Cybersecurity by Linus Torvalds,65
+Volume 629 - Handbook of Cloud Architecture by Martin Fowler,72
+Volume 630 - Handbook of Database Systems by Andrew Ng,79
+Volume 631 - Handbook of Software Craftsmanship by Donald Knuth,86
+Volume 632 - Handbook of Python Programming by Guido van Rossum,93
+Volume 633 - Handbook of Machine Learning by Robert C. Martin,100
+Volume 634 - Handbook of Data Structures by Jake VanderPlas,6
+Volume 635 - Handbook of Web Development by Stuart Russell,13
+Volume 636 - Handbook of Cybersecurity by Linus Torvalds,20
+Volume 637 - Handbook of Cloud Architecture by Martin Fowler,27
+Volume 638 - Handbook of Database Systems by Andrew Ng,34
+Volume 639 - Handbook of Software Craftsmanship by Donald Knuth,41
+Volume 640 - Handbook of Python Programming by Guido van Rossum,48
+Volume 641 - Handbook of Machine Learning by Robert C. Martin,55
+Volume 642 - Handbook of Data Structures by Jake VanderPlas,62
+Volume 643 - Handbook of Web Development by Stuart Russell,69
+Volume 644 - Handbook of Cybersecurity by Linus Torvalds,76
+Volume 645 - Handbook of Cloud Architecture by Martin Fowler,83
+Volume 646 - Handbook of Database Systems by Andrew Ng,90
+Volume 647 - Handbook of Software Craftsmanship by Donald Knuth,97
+Volume 648 - Handbook of Python Programming by Guido van Rossum,3
+Volume 649 - Handbook of Machine Learning by Robert C. Martin,10
+Volume 650 - Handbook of Data Structures by Jake VanderPlas,17
+Volume 651 - Handbook of Web Development by Stuart Russell,24
+Volume 652 - Handbook of Cybersecurity by Linus Torvalds,31
+Volume 653 - Handbook of Cloud Architecture by Martin Fowler,38
+Volume 654 - Handbook of Database Systems by Andrew Ng,45
+Volume 655 - Handbook of Software Craftsmanship by Donald Knuth,52
+Volume 656 - Handbook of Python Programming by Guido van Rossum,59
+Volume 657 - Handbook of Machine Learning by Robert C. Martin,66
+Volume 658 - Handbook of Data Structures by Jake VanderPlas,73
+Volume 659 - Handbook of Web Development by Stuart Russell,80
+Volume 660 - Handbook of Cybersecurity by Linus Torvalds,87
+Volume 661 - Handbook of Cloud Architecture by Martin Fowler,94
+Volume 662 - Handbook of Database Systems by Andrew Ng,0
+Volume 663 - Handbook of Software Craftsmanship by Donald Knuth,7
+Volume 664 - Handbook of Python Programming by Guido van Rossum,14
+Volume 665 - Handbook of Machine Learning by Robert C. Martin,21
+Volume 666 - Handbook of Data Structures by Jake VanderPlas,28
+Volume 667 - Handbook of Web Development by Stuart Russell,35
+Volume 668 - Handbook of Cybersecurity by Linus Torvalds,42
+Volume 669 - Handbook of Cloud Architecture by Martin Fowler,49
+Volume 670 - Handbook of Database Systems by Andrew Ng,56
+Volume 671 - Handbook of Software Craftsmanship by Donald Knuth,63
+Volume 672 - Handbook of Python Programming by Guido van Rossum,70
+Volume 673 - Handbook of Machine Learning by Robert C. Martin,77
+Volume 674 - Handbook of Data Structures by Jake VanderPlas,84
+Volume 675 - Handbook of Web Development by Stuart Russell,91
+Volume 676 - Handbook of Cybersecurity by Linus Torvalds,98
+Volume 677 - Handbook of Cloud Architecture by Martin Fowler,4
+Volume 678 - Handbook of Database Systems by Andrew Ng,11
+Volume 679 - Handbook of Software Craftsmanship by Donald Knuth,18
+Volume 680 - Handbook of Python Programming by Guido van Rossum,25
+Volume 681 - Handbook of Machine Learning by Robert C. Martin,32
+Volume 682 - Handbook of Data Structures by Jake VanderPlas,39
+Volume 683 - Handbook of Web Development by Stuart Russell,46
+Volume 684 - Handbook of Cybersecurity by Linus Torvalds,53
+Volume 685 - Handbook of Cloud Architecture by Martin Fowler,60
+Volume 686 - Handbook of Database Systems by Andrew Ng,67
+Volume 687 - Handbook of Software Craftsmanship by Donald Knuth,74
+Volume 688 - Handbook of Python Programming by Guido van Rossum,81
+Volume 689 - Handbook of Machine Learning by Robert C. Martin,88
+Volume 690 - Handbook of Data Structures by Jake VanderPlas,95
+Volume 691 - Handbook of Web Development by Stuart Russell,1
+Volume 692 - Handbook of Cybersecurity by Linus Torvalds,8
+Volume 693 - Handbook of Cloud Architecture by Martin Fowler,15
+Volume 694 - Handbook of Database Systems by Andrew Ng,22
+Volume 695 - Handbook of Software Craftsmanship by Donald Knuth,29
+Volume 696 - Handbook of Python Programming by Guido van Rossum,36
+Volume 697 - Handbook of Machine Learning by Robert C. Martin,43
+Volume 698 - Handbook of Data Structures by Jake VanderPlas,50
+Volume 699 - Handbook of Web Development by Stuart Russell,57
+Volume 700 - Handbook of Cybersecurity by Linus Torvalds,64
+Volume 701 - Handbook of Cloud Architecture by Martin Fowler,71
+Volume 702 - Handbook of Database Systems by Andrew Ng,78
+Volume 703 - Handbook of Software Craftsmanship by Donald Knuth,85
+Volume 704 - Handbook of Python Programming by Guido van Rossum,92
+Volume 705 - Handbook of Machine Learning by Robert C. Martin,99
+Volume 706 - Handbook of Data Structures by Jake VanderPlas,5
+Volume 707 - Handbook of Web Development by Stuart Russell,12
+Volume 708 - Handbook of Cybersecurity by Linus Torvalds,19
+Volume 709 - Handbook of Cloud Architecture by Martin Fowler,26
+Volume 710 - Handbook of Database Systems by Andrew Ng,33
+Volume 711 - Handbook of Software Craftsmanship by Donald Knuth,40
+Volume 712 - Handbook of Python Programming by Guido van Rossum,47
+Volume 713 - Handbook of Machine Learning by Robert C. Martin,54
+Volume 714 - Handbook of Data Structures by Jake VanderPlas,61
+Volume 715 - Handbook of Web Development by Stuart Russell,68
+Volume 716 - Handbook of Cybersecurity by Linus Torvalds,75
+Volume 717 - Handbook of Cloud Architecture by Martin Fowler,82
+Volume 718 - Handbook of Database Systems by Andrew Ng,89
+Volume 719 - Handbook of Software Craftsmanship by Donald Knuth,96
+Volume 720 - Handbook of Python Programming by Guido van Rossum,2
+Volume 721 - Handbook of Machine Learning by Robert C. Martin,9
+Volume 722 - Handbook of Data Structures by Jake VanderPlas,16
+Volume 723 - Handbook of Web Development by Stuart Russell,23
+Volume 724 - Handbook of Cybersecurity by Linus Torvalds,30
+Volume 725 - Handbook of Cloud Architecture by Martin Fowler,37
+Volume 726 - Handbook of Database Systems by Andrew Ng,44
+Volume 727 - Handbook of Software Craftsmanship by Donald Knuth,51
+Volume 728 - Handbook of Python Programming by Guido van Rossum,58
+Volume 729 - Handbook of Machine Learning by Robert C. Martin,65
+Volume 730 - Handbook of Data Structures by Jake VanderPlas,72
+Volume 731 - Handbook of Web Development by Stuart Russell,79
+Volume 732 - Handbook of Cybersecurity by Linus Torvalds,86
+Volume 733 - Handbook of Cloud Architecture by Martin Fowler,93
+Volume 734 - Handbook of Database Systems by Andrew Ng,100
+Volume 735 - Handbook of Software Craftsmanship by Donald Knuth,6
+Volume 736 - Handbook of Python Programming by Guido van Rossum,13
+Volume 737 - Handbook of Machine Learning by Robert C. Martin,20
+Volume 738 - Handbook of Data Structures by Jake VanderPlas,27
+Volume 739 - Handbook of Web Development by Stuart Russell,34
+Volume 740 - Handbook of Cybersecurity by Linus Torvalds,41
+Volume 741 - Handbook of Cloud Architecture by Martin Fowler,48
+Volume 742 - Handbook of Database Systems by Andrew Ng,55
+Volume 743 - Handbook of Software Craftsmanship by Donald Knuth,62
+Volume 744 - Handbook of Python Programming by Guido van Rossum,69
+Volume 745 - Handbook of Machine Learning by Robert C. Martin,76
+Volume 746 - Handbook of Data Structures by Jake VanderPlas,83
+Volume 747 - Handbook of Web Development by Stuart Russell,90
+Volume 748 - Handbook of Cybersecurity by Linus Torvalds,97
+Volume 749 - Handbook of Cloud Architecture by Martin Fowler,3
+Volume 750 - Handbook of Database Systems by Andrew Ng,10
+Volume 751 - Handbook of Software Craftsmanship by Donald Knuth,17
+Volume 752 - Handbook of Python Programming by Guido van Rossum,24
+Volume 753 - Handbook of Machine Learning by Robert C. Martin,31
+Volume 754 - Handbook of Data Structures by Jake VanderPlas,38
+Volume 755 - Handbook of Web Development by Stuart Russell,45
+Volume 756 - Handbook of Cybersecurity by Linus Torvalds,52
+Volume 757 - Handbook of Cloud Architecture by Martin Fowler,59
+Volume 758 - Handbook of Database Systems by Andrew Ng,66
+Volume 759 - Handbook of Software Craftsmanship by Donald Knuth,73
+Volume 760 - Handbook of Python Programming by Guido van Rossum,80
+Volume 761 - Handbook of Machine Learning by Robert C. Martin,87
+Volume 762 - Handbook of Data Structures by Jake VanderPlas,94
+Volume 763 - Handbook of Web Development by Stuart Russell,0
+Volume 764 - Handbook of Cybersecurity by Linus Torvalds,7
+Volume 765 - Handbook of Cloud Architecture by Martin Fowler,14
+Volume 766 - Handbook of Database Systems by Andrew Ng,21
+Volume 767 - Handbook of Software Craftsmanship by Donald Knuth,28
+Volume 768 - Handbook of Python Programming by Guido van Rossum,35
+Volume 769 - Handbook of Machine Learning by Robert C. Martin,42
+Volume 770 - Handbook of Data Structures by Jake VanderPlas,49
+Volume 771 - Handbook of Web Development by Stuart Russell,56
+Volume 772 - Handbook of Cybersecurity by Linus Torvalds,63
+Volume 773 - Handbook of Cloud Architecture by Martin Fowler,70
+Volume 774 - Handbook of Database Systems by Andrew Ng,77
+Volume 775 - Handbook of Software Craftsmanship by Donald Knuth,84
+Volume 776 - Handbook of Python Programming by Guido van Rossum,91
+Volume 777 - Handbook of Machine Learning by Robert C. Martin,98
+Volume 778 - Handbook of Data Structures by Jake VanderPlas,4
+Volume 779 - Handbook of Web Development by Stuart Russell,11
+Volume 780 - Handbook of Cybersecurity by Linus Torvalds,18
+Volume 781 - Handbook of Cloud Architecture by Martin Fowler,25
+Volume 782 - Handbook of Database Systems by Andrew Ng,32
+Volume 783 - Handbook of Software Craftsmanship by Donald Knuth,39
+Volume 784 - Handbook of Python Programming by Guido van Rossum,46
+Volume 785 - Handbook of Machine Learning by Robert C. Martin,53
+Volume 786 - Handbook of Data Structures by Jake VanderPlas,60
+Volume 787 - Handbook of Web Development by Stuart Russell,67
+Volume 788 - Handbook of Cybersecurity by Linus Torvalds,74
+Volume 789 - Handbook of Cloud Architecture by Martin Fowler,81
+Volume 790 - Handbook of Database Systems by Andrew Ng,88
+Volume 791 - Handbook of Software Craftsmanship by Donald Knuth,95
+Volume 792 - Handbook of Python Programming by Guido van Rossum,1
+Volume 793 - Handbook of Machine Learning by Robert C. Martin,8
+Volume 794 - Handbook of Data Structures by Jake VanderPlas,15
+Volume 795 - Handbook of Web Development by Stuart Russell,22
+Volume 796 - Handbook of Cybersecurity by Linus Torvalds,29
+Volume 797 - Handbook of Cloud Architecture by Martin Fowler,36
+Volume 798 - Handbook of Database Systems by Andrew Ng,43
+Volume 799 - Handbook of Software Craftsmanship by Donald Knuth,50
+Volume 800 - Handbook of Python Programming by Guido van Rossum,57
+Volume 801 - Handbook of Machine Learning by Robert C. Martin,64
+Volume 802 - Handbook of Data Structures by Jake VanderPlas,71
+Volume 803 - Handbook of Web Development by Stuart Russell,78
+Volume 804 - Handbook of Cybersecurity by Linus Torvalds,85
+Volume 805 - Handbook of Cloud Architecture by Martin Fowler,92
+Volume 806 - Handbook of Database Systems by Andrew Ng,99
+Volume 807 - Handbook of Software Craftsmanship by Donald Knuth,5
+Volume 808 - Handbook of Python Programming by Guido van Rossum,12
+Volume 809 - Handbook of Machine Learning by Robert C. Martin,19
+Volume 810 - Handbook of Data Structures by Jake VanderPlas,26
+Volume 811 - Handbook of Web Development by Stuart Russell,33
+Volume 812 - Handbook of Cybersecurity by Linus Torvalds,40
+Volume 813 - Handbook of Cloud Architecture by Martin Fowler,47
+Volume 814 - Handbook of Database Systems by Andrew Ng,54
+Volume 815 - Handbook of Software Craftsmanship by Donald Knuth,61
+Volume 816 - Handbook of Python Programming by Guido van Rossum,68
+Volume 817 - Handbook of Machine Learning by Robert C. Martin,75
+Volume 818 - Handbook of Data Structures by Jake VanderPlas,82
+Volume 819 - Handbook of Web Development by Stuart Russell,89
+Volume 820 - Handbook of Cybersecurity by Linus Torvalds,96
+Volume 821 - Handbook of Cloud Architecture by Martin Fowler,2
+Volume 822 - Handbook of Database Systems by Andrew Ng,9
+Volume 823 - Handbook of Software Craftsmanship by Donald Knuth,16
+Volume 824 - Handbook of Python Programming by Guido van Rossum,23
+Volume 825 - Handbook of Machine Learning by Robert C. Martin,30
+Volume 826 - Handbook of Data Structures by Jake VanderPlas,37
+Volume 827 - Handbook of Web Development by Stuart Russell,44
+Volume 828 - Handbook of Cybersecurity by Linus Torvalds,51
+Volume 829 - Handbook of Cloud Architecture by Martin Fowler,58
+Volume 830 - Handbook of Database Systems by Andrew Ng,65
+Volume 831 - Handbook of Software Craftsmanship by Donald Knuth,72
+Volume 832 - Handbook of Python Programming by Guido van Rossum,79
+Volume 833 - Handbook of Machine Learning by Robert C. Martin,86
+Volume 834 - Handbook of Data Structures by Jake VanderPlas,93
+Volume 835 - Handbook of Web Development by Stuart Russell,100
+Volume 836 - Handbook of Cybersecurity by Linus Torvalds,6
+Volume 837 - Handbook of Cloud Architecture by Martin Fowler,13
+Volume 838 - Handbook of Database Systems by Andrew Ng,20
+Volume 839 - Handbook of Software Craftsmanship by Donald Knuth,27
+Volume 840 - Handbook of Python Programming by Guido van Rossum,34
+Volume 841 - Handbook of Machine Learning by Robert C. Martin,41
+Volume 842 - Handbook of Data Structures by Jake VanderPlas,48
+Volume 843 - Handbook of Web Development by Stuart Russell,55
+Volume 844 - Handbook of Cybersecurity by Linus Torvalds,62
+Volume 845 - Handbook of Cloud Architecture by Martin Fowler,69
+Volume 846 - Handbook of Database Systems by Andrew Ng,76
+Volume 847 - Handbook of Software Craftsmanship by Donald Knuth,83
+Volume 848 - Handbook of Python Programming by Guido van Rossum,90
+Volume 849 - Handbook of Machine Learning by Robert C. Martin,97
+Volume 850 - Handbook of Data Structures by Jake VanderPlas,3
+Volume 851 - Handbook of Web Development by Stuart Russell,10
+Volume 852 - Handbook of Cybersecurity by Linus Torvalds,17
+Volume 853 - Handbook of Cloud Architecture by Martin Fowler,24
+Volume 854 - Handbook of Database Systems by Andrew Ng,31
+Volume 855 - Handbook of Software Craftsmanship by Donald Knuth,38
+Volume 856 - Handbook of Python Programming by Guido van Rossum,45
+Volume 857 - Handbook of Machine Learning by Robert C. Martin,52
+Volume 858 - Handbook of Data Structures by Jake VanderPlas,59
+Volume 859 - Handbook of Web Development by Stuart Russell,66
+Volume 860 - Handbook of Cybersecurity by Linus Torvalds,73
+Volume 861 - Handbook of Cloud Architecture by Martin Fowler,80
+Volume 862 - Handbook of Database Systems by Andrew Ng,87
+Volume 863 - Handbook of Software Craftsmanship by Donald Knuth,94
+Volume 864 - Handbook of Python Programming by Guido van Rossum,0
+Volume 865 - Handbook of Machine Learning by Robert C. Martin,7
+Volume 866 - Handbook of Data Structures by Jake VanderPlas,14
+Volume 867 - Handbook of Web Development by Stuart Russell,21
+Volume 868 - Handbook of Cybersecurity by Linus Torvalds,28
+Volume 869 - Handbook of Cloud Architecture by Martin Fowler,35
+Volume 870 - Handbook of Database Systems by Andrew Ng,42
+Volume 871 - Handbook of Software Craftsmanship by Donald Knuth,49
+Volume 872 - Handbook of Python Programming by Guido van Rossum,56
+Volume 873 - Handbook of Machine Learning by Robert C. Martin,63
+Volume 874 - Handbook of Data Structures by Jake VanderPlas,70
+Volume 875 - Handbook of Web Development by Stuart Russell,77
+Volume 876 - Handbook of Cybersecurity by Linus Torvalds,84
+Volume 877 - Handbook of Cloud Architecture by Martin Fowler,91
+Volume 878 - Handbook of Database Systems by Andrew Ng,98
+Volume 879 - Handbook of Software Craftsmanship by Donald Knuth,4
+Volume 880 - Handbook of Python Programming by Guido van Rossum,11
+Volume 881 - Handbook of Machine Learning by Robert C. Martin,18
+Volume 882 - Handbook of Data Structures by Jake VanderPlas,25
+Volume 883 - Handbook of Web Development by Stuart Russell,32
+Volume 884 - Handbook of Cybersecurity by Linus Torvalds,39
+Volume 885 - Handbook of Cloud Architecture by Martin Fowler,46
+Volume 886 - Handbook of Database Systems by Andrew Ng,53
+Volume 887 - Handbook of Software Craftsmanship by Donald Knuth,60
+Volume 888 - Handbook of Python Programming by Guido van Rossum,67
+Volume 889 - Handbook of Machine Learning by Robert C. Martin,74
+Volume 890 - Handbook of Data Structures by Jake VanderPlas,81
+Volume 891 - Handbook of Web Development by Stuart Russell,88
+Volume 892 - Handbook of Cybersecurity by Linus Torvalds,95
+Volume 893 - Handbook of Cloud Architecture by Martin Fowler,1
+Volume 894 - Handbook of Database Systems by Andrew Ng,8
+Volume 895 - Handbook of Software Craftsmanship by Donald Knuth,15
+Volume 896 - Handbook of Python Programming by Guido van Rossum,22
+Volume 897 - Handbook of Machine Learning by Robert C. Martin,29
+Volume 898 - Handbook of Data Structures by Jake VanderPlas,36
+Volume 899 - Handbook of Web Development by Stuart Russell,43
+Volume 900 - Handbook of Cybersecurity by Linus Torvalds,50
+Volume 901 - Handbook of Cloud Architecture by Martin Fowler,57
+Volume 902 - Handbook of Database Systems by Andrew Ng,64
+Volume 903 - Handbook of Software Craftsmanship by Donald Knuth,71
+Volume 904 - Handbook of Python Programming by Guido van Rossum,78
+Volume 905 - Handbook of Machine Learning by Robert C. Martin,85
+Volume 906 - Handbook of Data Structures by Jake VanderPlas,92
+Volume 907 - Handbook of Web Development by Stuart Russell,99
+Volume 908 - Handbook of Cybersecurity by Linus Torvalds,5
+Volume 909 - Handbook of Cloud Architecture by Martin Fowler,12
+Volume 910 - Handbook of Database Systems by Andrew Ng,19
+Volume 911 - Handbook of Software Craftsmanship by Donald Knuth,26
+Volume 912 - Handbook of Python Programming by Guido van Rossum,33
+Volume 913 - Handbook of Machine Learning by Robert C. Martin,40
+Volume 914 - Handbook of Data Structures by Jake VanderPlas,47
+Volume 915 - Handbook of Web Development by Stuart Russell,54
+Volume 916 - Handbook of Cybersecurity by Linus Torvalds,61
+Volume 917 - Handbook of Cloud Architecture by Martin Fowler,68
+Volume 918 - Handbook of Database Systems by Andrew Ng,75
+Volume 919 - Handbook of Software Craftsmanship by Donald Knuth,82
+Volume 920 - Handbook of Python Programming by Guido van Rossum,89
+Volume 921 - Handbook of Machine Learning by Robert C. Martin,96
+Volume 922 - Handbook of Data Structures by Jake VanderPlas,2
+Volume 923 - Handbook of Web Development by Stuart Russell,9
+Volume 924 - Handbook of Cybersecurity by Linus Torvalds,16
+Volume 925 - Handbook of Cloud Architecture by Martin Fowler,23
+Volume 926 - Handbook of Database Systems by Andrew Ng,30
+Volume 927 - Handbook of Software Craftsmanship by Donald Knuth,37
+Volume 928 - Handbook of Python Programming by Guido van Rossum,44
+Volume 929 - Handbook of Machine Learning by Robert C. Martin,51
+Volume 930 - Handbook of Data Structures by Jake VanderPlas,58
+Volume 931 - Handbook of Web Development by Stuart Russell,65
+Volume 932 - Handbook of Cybersecurity by Linus Torvalds,72
+Volume 933 - Handbook of Cloud Architecture by Martin Fowler,79
+Volume 934 - Handbook of Database Systems by Andrew Ng,86
+Volume 935 - Handbook of Software Craftsmanship by Donald Knuth,93
+Volume 936 - Handbook of Python Programming by Guido van Rossum,100
+Volume 937 - Handbook of Machine Learning by Robert C. Martin,6
+Volume 938 - Handbook of Data Structures by Jake VanderPlas,13
+Volume 939 - Handbook of Web Development by Stuart Russell,20
+Volume 940 - Handbook of Cybersecurity by Linus Torvalds,27
+Volume 941 - Handbook of Cloud Architecture by Martin Fowler,34
+Volume 942 - Handbook of Database Systems by Andrew Ng,41
+Volume 943 - Handbook of Software Craftsmanship by Donald Knuth,48
+Volume 944 - Handbook of Python Programming by Guido van Rossum,55
+Volume 945 - Handbook of Machine Learning by Robert C. Martin,62
+Volume 946 - Handbook of Data Structures by Jake VanderPlas,69
+Volume 947 - Handbook of Web Development by Stuart Russell,76
+Volume 948 - Handbook of Cybersecurity by Linus Torvalds,83
+Volume 949 - Handbook of Cloud Architecture by Martin Fowler,90
+Volume 950 - Handbook of Database Systems by Andrew Ng,97
+Volume 951 - Handbook of Software Craftsmanship by Donald Knuth,3
+Volume 952 - Handbook of Python Programming by Guido van Rossum,10
+Volume 953 - Handbook of Machine Learning by Robert C. Martin,17
+Volume 954 - Handbook of Data Structures by Jake VanderPlas,24
+Volume 955 - Handbook of Web Development by Stuart Russell,31
+Volume 956 - Handbook of Cybersecurity by Linus Torvalds,38
+Volume 957 - Handbook of Cloud Architecture by Martin Fowler,45
+Volume 958 - Handbook of Database Systems by Andrew Ng,52
+Volume 959 - Handbook of Software Craftsmanship by Donald Knuth,59
+Volume 960 - Handbook of Python Programming by Guido van Rossum,66
+Volume 961 - Handbook of Machine Learning by Robert C. Martin,73
+Volume 962 - Handbook of Data Structures by Jake VanderPlas,80
+Volume 963 - Handbook of Web Development by Stuart Russell,87
+Volume 964 - Handbook of Cybersecurity by Linus Torvalds,94
+Volume 965 - Handbook of Cloud Architecture by Martin Fowler,0
+Volume 966 - Handbook of Database Systems by Andrew Ng,7
+Volume 967 - Handbook of Software Craftsmanship by Donald Knuth,14
+Volume 968 - Handbook of Python Programming by Guido van Rossum,21
+Volume 969 - Handbook of Machine Learning by Robert C. Martin,28
+Volume 970 - Handbook of Data Structures by Jake VanderPlas,35
+Volume 971 - Handbook of Web Development by Stuart Russell,42
+Volume 972 - Handbook of Cybersecurity by Linus Torvalds,49
+Volume 973 - Handbook of Cloud Architecture by Martin Fowler,56
+Volume 974 - Handbook of Database Systems by Andrew Ng,63
+Volume 975 - Handbook of Software Craftsmanship by Donald Knuth,70
+Volume 976 - Handbook of Python Programming by Guido van Rossum,77
+Volume 977 - Handbook of Machine Learning by Robert C. Martin,84
+Volume 978 - Handbook of Data Structures by Jake VanderPlas,91
+Volume 979 - Handbook of Web Development by Stuart Russell,98
+Volume 980 - Handbook of Cybersecurity by Linus Torvalds,4
+Volume 981 - Handbook of Cloud Architecture by Martin Fowler,11
+Volume 982 - Handbook of Database Systems by Andrew Ng,18
+Volume 983 - Handbook of Software Craftsmanship by Donald Knuth,25
+Volume 984 - Handbook of Python Programming by Guido van Rossum,32
+Volume 985 - Handbook of Machine Learning by Robert C. Martin,39
+Volume 986 - Handbook of Data Structures by Jake VanderPlas,46
+Volume 987 - Handbook of Web Development by Stuart Russell,53
+Volume 988 - Handbook of Cybersecurity by Linus Torvalds,60
+Volume 989 - Handbook of Cloud Architecture by Martin Fowler,67
+Volume 990 - Handbook of Database Systems by Andrew Ng,74
+Volume 991 - Handbook of Software Craftsmanship by Donald Knuth,81
+Volume 992 - Handbook of Python Programming by Guido van Rossum,88
+Volume 993 - Handbook of Machine Learning by Robert C. Martin,95
+Volume 994 - Handbook of Data Structures by Jake VanderPlas,1
+Volume 995 - Handbook of Web Development by Stuart Russell,8
+Volume 996 - Handbook of Cybersecurity by Linus Torvalds,15
+Volume 997 - Handbook of Cloud Architecture by Martin Fowler,22
+Volume 998 - Handbook of Database Systems by Andrew Ng,29
+Volume 999 - Handbook of Software Craftsmanship by Donald Knuth,36
+Volume 1000 - Handbook of Python Programming by Guido van Rossum,43

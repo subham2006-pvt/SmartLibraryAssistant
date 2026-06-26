@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+.streamlit/
+chroma_db/
+faiss_index/
+demand_model.pkl
