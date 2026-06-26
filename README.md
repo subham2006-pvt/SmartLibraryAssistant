@@ -1,37 +1,41 @@
-# Smart Library Ecosystem v1.0.0
+# Smart Library Assistant
 
-An enterprise-ready, dual-workspace smart library management system combining advanced **Computer Vision Metadata Extraction (OCR)**, **RAG-based Semantic Context Document Navigation**, and a **Predictive Analytics Machine Learning Ingest Pipeline Engine**.
+A modular, lightweight Streamlit dashboard designed to streamline small-to-medium library operations. This assistant bridges physical inventory with digital tracking by offering an automated book cover scanner (via OpenCV and Tesseract OCR), a local contextual document search engine (via a localized FAISS vector store), and a predictive demand forecasting module utilizing mathematical regression analysis.
 
-The ecosystem leverages state-of-the-art unstructured data parsing modules alongside statistical regression layouts wrapped in a lightweight, high-performance Streamlit microservice layer.
-
----
-
-## 🧭 Core Architectural Engine Layout
-
-The application isolates functional concerns into two highly optimized standalone workspaces managed via a central interactive Navigation Hub viewport:
-
-### 1. Vision & QA Engine Workspace
-* **Adaptive Computer Vision Ingestion Pass:** Processes high-stylized color graphic media assets (e.g., book cover jackets) using an upscale bilinear/bicubic scale interpolation matrix pass via OpenCV (`cv2`).
-* **Multi-Pass Sparse Optical Extraction Pipeline:** Combines Raw RGB matrices, localized Adaptive Gaussian threshold filtering, and high-contrast Otsu Binarization layers with explicit Tesseract execution flags (`--psm 11`) to isolate scattered/stylized title and author text strings.
-* **Context-Bounded Retrieval-Augmented Generation (RAG):** Links OCR inputs with user queries to compute semantic vector lookup space coordinates against unstructured local operational guidelines mapped out via a centralized FAISS in-memory vector database matrix.
-
-### 2. Demand Forecaster Dashboard Workspace
-* **Serialized Inference Architecture:** Deserializes a trained weight configuration (`demand_model.pkl`) to evaluate incoming target asset title parameter matrices dynamically.
-* **Automated Structural Action Alerts:** Evaluates computed predictive analytics scoring limits down to precision baseline thresholds to flag real-time high-demand loan windows and dispatch critical restocking administrative alerts.
+The goal of this project is to turn chaotic physical assets into searchable digital records while giving library administrators a data-driven approach to tracking book circulation and shortages.
 
 ---
 
-## 🛠️ System Requirements & Native External Binds
+## Technical Architecture & Core Workflows
 
-### Operating System Environment
-* Verified compatibility targets: macOS Sonoma / Sequoia (`arm64` Apple Silicon architecture layout models) and universal Linux environments.
-* Language Target Environment: `Python 3.11` to `Python 3.13` explicit execution virtual environments (`venv`).
+The application handles operations through a split-screen workspace interface:
 
-### Explicit Machine Binary Bindings
-This system utilizes external binary page segmenters. For systems matching the target macOS host structure, Tesseract must be bound via Homebrew directly to system configuration environment paths:
-* Standard Target Binary Location: `/opt/homebrew/bin/tesseract`
+### 1. Vision & QA Engine (Image Ingestion & RAG)
+* **The Challenge with Book Covers:** Standard document OCR fails on book covers due to stylized typography, vertical layouts, and complex background graphic layers. 
+* **The Multi-Pass CV Pipeline:** To resolve this, the image ingestion layer uses OpenCV to upscale the incoming file by $2\times$ via high-fidelity cubic interpolation. It splits the workflow into three simultaneous image filter tracks: a raw color matrix pass, a standard grayscale pass, and an high-contrast adaptive Gaussian/Otsu binarization pass.
+* **Sparse Text Targeting:** Tesseract is executed with the explicit configuration flag `--psm 11` (Sparse Text Mode), instructing the engine to look for disconnected chunks of text anywhere across the image layout. 
+* **Human-in-the-Loop Override:** If a title font is too abstract and a letter gets misspelled, interactive UI input fields populate right below the preview, letting you verify or completely type over the detected strings by hand before committing it to memory.
+* **Retrieval-Augmented Generation (RAG):** The verified Title and Author string arrays are combined with the user's natural language question and routed through `DeterministicFakeEmbedding` vector search logic. This queries the active in-memory **FAISS database index** to retrieve the exact matching string from your rule sets instantly.
 
-To spin up this prerequisite component on your system host machine, initialize your system shell terminal layout and execute:
-```bash
-brew update
-brew install tesseract
+### 2. Demand Forecaster Dashboard (Analytics & Inventory Control)
+* **Dynamic Content Loading:** Rather than hardcoding data options, the dropdown menus in this tab scan your local historical dataset to dynamically generate tracking options on the fly.
+* **Linear Regression Simulation:** The inference engine deserializes a pre-packaged predictive weight matrix file (`demand_model.pkl`). It parses the title lengths and baseline loan frequency vectors through a linear function to compute a real-time circulation score scaled from 0 to 100.
+* **Automated Stock Level Alerts:** If a book’s computed circulation volume crosses a threshold of 70/100, the app overrides standard reporting metrics to display a prominent critical warning card, calculating recommended physical book restock requirements.
+
+---
+
+## Project Directory Map
+
+A typical setup deployment should mirror the following directory structure:
+```text
+SmartLibraryAssistant/
+│
+├── app.py                  # Main Streamlit UI layout and backend processing routes
+├── generate_data.py         # Automation script to quickly populate 1,000 baseline items
+│
+├── library_rules.txt       # Unstructured local text rules file (RAG Knowledge Source)
+├── historical_loans.csv     # Tabular past loan volume performance statistics
+├── demand_model.pkl         # Serialized linear model parameter weights file
+│
+├── .gitignore              # Tells git to keep large virtual files out of the repository
+└── README.md               # Documentation file (This document)
